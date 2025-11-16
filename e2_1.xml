@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-11-16T23:07:24.391793+05:30 by Eclipse SUMO GUI 1.25.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="T:\tracii\RL.net.xml"/>
+        <route-files value="T:\tracii\RL.rou.xml"/>
+        <additional-files value="T:\tracii\RL.add.xml"/>
+    </input>
+
+    <time>
+        <step-length value="0.10"/>
+    </time>
+
+    <processing>
+        <lateral-resolution value="0"/>
+    </processing>
+
+    <traci_server>
+        <remote-port value="60332"/>
+    </traci_server>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e2_file.xsd">
+   <interval begin="0.00" end="300.00" id="Node1_2_EB_0" sampledSeconds="212.36" nVehEntered="53" nVehLeft="52" nVehSeen="53" meanSpeed="3.63" meanTimeLoss="2.96" meanOccupancy="23.12" maxOccupancy="66.75" meanMaxJamLengthInVehicles="0.38" meanMaxJamLengthInMeters="1.57" maxJamLengthInVehicles="2" maxJamLengthInMeters="9.74" jamLengthInVehiclesSum="1142" jamLengthInMetersSum="4702.72" meanHaltingDuration="16.87" maxHaltingDuration="30.60" haltingDurationSum="118.10" meanIntervalHaltingDuration="16.87" maxIntervalHaltingDuration="30.60" intervalHaltingDurationSum="118.10" startedHalts="11.00" meanVehicleNumber="0.72" maxVehicleNumber="2" />
+   <interval begin="300.00" end="600.00" id="Node1_2_EB_0" sampledSeconds="178.50" nVehEntered="48" nVehLeft="49" nVehSeen="49" meanSpeed="3.90" meanTimeLoss="2.58" meanOccupancy="20.79" maxOccupancy="62.20" meanMaxJamLengthInVehicles="0.28" meanMaxJamLengthInMeters="1.20" maxJamLengthInVehicles="2" maxJamLengthInMeters="8.45" jamLengthInVehiclesSum="841" jamLengthInMetersSum="3597.03" meanHaltingDuration="11.88" maxHaltingDuration="23.70" haltingDurationSum="95.00" meanIntervalHaltingDuration="11.01" maxIntervalHaltingDuration="20.60" intervalHaltingDurationSum="88.10" startedHalts="10.00" meanVehicleNumber="0.61" maxVehicleNumber="2" />
+   <interval begin="600.00" end="900.00" id="Node1_2_EB_0" sampledSeconds="206.46" nVehEntered="56" nVehLeft="55" nVehSeen="56" meanSpeed="4.01" meanTimeLoss="2.59" meanOccupancy="22.87" maxOccupancy="65.70" meanMaxJamLengthInVehicles="0.36" meanMaxJamLengthInMeters="1.52" maxJamLengthInVehicles="2" maxJamLengthInMeters="9.22" jamLengthInVehiclesSum="1081" jamLengthInMetersSum="4546.10" meanHaltingDuration="18.67" maxHaltingDuration="29.90" haltingDurationSum="112.00" meanIntervalHaltingDuration="18.67" maxIntervalHaltingDuration="29.90" intervalHaltingDurationSum="112.00" startedHalts="9.00" meanVehicleNumber="0.71" maxVehicleNumber="2" />
+   <interval begin="900.00" end="1000.00" id="Node1_2_EB_0" sampledSeconds="60.93" nVehEntered="16" nVehLeft="16" nVehSeen="17" meanSpeed="3.81" meanTimeLoss="2.54" meanOccupancy="20.12" maxOccupancy="62.12" meanMaxJamLengthInVehicles="0.31" meanMaxJamLengthInMeters="1.29" maxJamLengthInVehicles="2" maxJamLengthInMeters="8.74" jamLengthInVehiclesSum="313" jamLengthInMetersSum="1291.89" meanHaltingDuration="16.15" maxHaltingDuration="21.70" haltingDurationSum="32.30" meanIntervalHaltingDuration="16.15" maxIntervalHaltingDuration="21.70" intervalHaltingDurationSum="32.30" startedHalts="3.00" meanVehicleNumber="0.62" maxVehicleNumber="2" />
+</detector>
